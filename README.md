@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0486-predict-the-winner) |
 | [0611-valid-triangle-number](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0658-find-k-closest-elements) |
+| [0704-binary-search](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0704-binary-search) |
 | [0835-image-overlap](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0912-sort-an-array) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0436-find-right-interval](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0436-find-right-interval) |
 | [0611-valid-triangle-number](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0658-find-k-closest-elements) |
+| [0704-binary-search](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0704-binary-search) |
 | [0981-time-based-key-value-store](https://github.com/vanityagi06/daily-DSA-progress/tree/master/0981-time-based-key-value-store) |
 | [1146-snapshot-array](https://github.com/vanityagi06/daily-DSA-progress/tree/master/1146-snapshot-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vanityagi06/daily-DSA-progress/tree/master/1385-find-the-distance-value-between-two-arrays) |
